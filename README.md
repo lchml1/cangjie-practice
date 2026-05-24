@@ -30,7 +30,7 @@ A simple HTML-based Cangjie typing practice web app.
 ## 🚀 快速上手 (How to Run)
 
 1. 點擊專案的正式發布網址（請自行替換成你的 GitHub Pages 網址）：
-   `https://<你的GitHub帳號>.github.io/cangjie-practice/`
+   `https://lchml1.github.io/cangjie-practice/`
 2. 看著畫面上的提示漢字，在鍵盤上敲擊對應的倉頡字母。
 3. 答對時鍵盤會閃爍綠燈，答錯則會貼心顯示正確拆碼提示。
 
@@ -38,5 +38,5 @@ A simple HTML-based Cangjie typing practice web app.
 
 ## 🤝 鳴謝 (Credits)
 
-* **Dict Source:** 倉頡五代字庫源自開源項目 [rime/rime-cangjie](https://github.com/rime/rime-cangjie)。
-* **AI Pair Programmer:** Powered by **Claude**, thanks for the perfect vibe coding experience! ✨
+* 倉頡五代字庫源自開源項目 [rime/rime-cangjie](https://github.com/rime/rime-cangjie)
+* Powered by **Claude**
